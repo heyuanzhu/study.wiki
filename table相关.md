@@ -1,0 +1,1 @@
+连续英文字符换行有些吃力（可以嵌套table-layout:fixed解决
