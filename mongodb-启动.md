@@ -1,0 +1,1 @@
+./mongod --dbpath /Users/heyuanzhu/Documents/likes/blog/db 
