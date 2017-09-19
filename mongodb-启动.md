@@ -11,3 +11,7 @@
 
 
 关闭Mongodb ：ctrl+c 或者 db.shutdownServer({force : true}); 第二种方法需要将数据库切换至admin数据库
+
+
+
+http://www.cnblogs.com/wx1993/p/5187530.html
